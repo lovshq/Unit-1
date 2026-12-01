@@ -1,25 +1,26 @@
 let array = [
-   {name: "BMW M4", price: 80000, image: "M4"},
-   {name: "Wine Red BMW M4", price: 80000, image: "redm4"},
-   {name: "Porsche 911 Gt3RS", price: 20000, image: "Porsche"},
-   {name: "Porsche 918 Spyder", price: 5000000, image: "918"},
-   {name: "Chevrolet Corvette c8", price: 120000, image: "C8"},
-   {name: "Toyota Supra MK4", price: 60000, image: "Supra"}, 
-   {name: "Koenigsegg Agera", price:2450000, image: "Agera"},
-   {name: "Mclaren 720s", price: 300000, image: "720s"},
-   {name: "Bugatti Chiron", price: 5900000, image: "Chiron"},
-   {name: "Corvette Stingray", price: 115000, image: "Stingray"}, 
-   {name: "Yamaha R6", price: 17000, image: "R6" },
-   {name: "Yamaha R7", price: 9000, image: "R7"},
-   {name: "BMW S10000rr", price: 18000, image: "s10000rr"},
-   {name: "Ferrari 2012 California", price: 100000, image: "California"},
-   {name: "Ferrari SF90", price: 500000, image: "SF90"},
-   {name: "Ferrari LaFerrari", price: 1500000, image: "laferrari"},
-   {name: "Lamborghini Revuelto", price: 670000, image: "Revuelto"},
-   {name: "McLaren Senna", price: 3000000, image: "Senna"}, 
-   {name: "McLaren 765LT", price: 800000, image: "765LT"},
-   {name: "Ferrari SF90 Stradale", price: 530000, image: "Stradale"}
+   {name: "BMW M4", price: 80000, image: "M4.jpg"},
+   {name: "Wine Red BMW M4", price: 80000, image: "redm4.jpg"},
+   {name: "Porsche 911 Gt3RS", price: 20000, image: "Porsche.jpg"},
+   {name: "Porsche 918 Spyder", price: 5000000, image: "918.jpg"},
+   {name: "Chevrolet Corvette c8", price: 120000, image: "C8.jpg"},
+   {name: "Toyota Supra MK4", price: 60000, image: "Supra.jpg"}, 
+   {name: "Koenigsegg Agera", price:2450000, image: "Agera.jpg"},
+   {name: "Mclaren 720s", price: 300000, image: "720s.jpg"},
+   {name: "Bugatti Chiron", price: 5900000, image: "Chiron.jpg"},
+   {name: "Corvette Stingray", price: 115000, image: "Stingray.jpg"}, 
+   {name: "Yamaha R6", price: 17000, image: "R6.jpg" },
+   {name: "Yamaha R7", price: 9000, image: "R7.jpg"},
+   {name: "BMW S10000rr", price: 18000, image: "s1000rr.jpg"},
+   {name: "Ferrari 2012 California", price: 100000, image: "California.jpg"},
+   {name: "Ferrari SF90", price: 500000, image: "SF90.jpg"},
+   {name: "Ferrari LaFerrari", price: 1500000, image: "laferrari.jpg"},
+   {name: "Lamborghini Revuelto", price: 670000, image: "Revuelto.jpg"},
+   {name: "McLaren Senna", price: 3000000, image: "Senna.jpg"}, 
+   {name: "McLaren 765LT", price: 800000, image: "765LT.jpg"},
+   {name: "Ferrari SF90 Stradale", price: 530000, image: "Stradale.jpg"}
 ]
+
 function inject(item) {
     const container = document.querySelector(".container");
     container.insertAdjacentHTML(
@@ -27,9 +28,9 @@ function inject(item) {
         `<div class="card" data-item="${item.name}">
             <h2 class="card-name">${item.name}</h2>
             <img
-                class="card-image"
+                class="card-img"
                 src="img/${item.image}"
-                alt="${item.name}"
+                alt=""
             >
             <p class="desc">${item.description}</p>
             <p class="price">$${item.price.toLocaleString()}</p>
@@ -100,7 +101,8 @@ function updateCart() {
     document.querySelector("#cart-count").textContent = count;
     document.querySelector("#cart-total").textContent =
         total.toLocaleString();
-    // Add event listeners to remove buttons
+
+    // remove buttons
     const removeButtons = document.querySelectorAll(".remove-btn");
     removeButtons.forEach(function(button) {
         button.addEventListener("click", function() {
@@ -130,3 +132,6 @@ document.querySelector("#cart-button").addEventListener(
         document.querySelector("#shopping-cart").scrollIntoView();
     }
    );
+
+// filter
+const filter = document.querySelectorAll
