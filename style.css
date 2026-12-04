@@ -105,3 +105,19 @@
   justify-content: center;
   background-color: #240000;
 }
+.filters {
+  text-align: center;
+  margin: 20px;
+}
+
+.filters label {
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.filters select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
