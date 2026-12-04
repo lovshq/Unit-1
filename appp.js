@@ -152,19 +152,19 @@ priceFilter.addEventListener("change", function() {
         if (selectedPrice == "all") {
             card.style.display = "block";
         }
-        else if (selectedPrice == "under50000" && price < 50000) {
+        else if (selectedPrice === "under50000" && price < 50000) {
             card.style.display = "block";
         }
-        else if (selectedPrice == "50000-100000" && price >= 50000 && price <= 100000) {
+        else if (selectedPrice === "50000-100000" && price >= 50000 && price <= 100000) {
             card.style.display = "block";
         }
-        else if (selectedPrice == "100000-500000" && price > 100000 && price <= 500000) {
+        else if (selectedPrice === "100000-500000" && price > 100000 && price <= 500000) {
             card.style.display = "block";
         }
-        else if (selectedPrice == "500000-1000000" && price > 500000 && price <= 1000000) {
+        else if (selectedPrice === "500000-1000000" && price > 500000 && price <= 1000000) {
             card.style.display = "block";
         }
-        else if (selectedPrice == "over1000000" && price > 1000000) {
+        else if (selectedPrice === "over1000000" && price > 1000000) {
             card.style.display = "block";
         }
         else {
