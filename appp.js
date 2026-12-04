@@ -134,4 +134,42 @@ document.querySelector("#cart-button").addEventListener(
    );
 
 // filter
-const filter = document.querySelectorAll
+// filter
+let priceFilter = document.getElementById("price-filter");
+
+
+priceFilter.addEventListener("change", function() {
+    let selectedPrice = priceFilter.value;
+
+
+    let cards = document.querySelectorAll(".card");
+
+
+    cards.forEach(function(card) {
+        let price = Number(card.getAttribute("data-price"));
+
+
+        if (selectedPrice == "all") {
+            card.style.display = "block";
+        }
+        else if (selectedPrice == "under50000" && price < 50000) {
+            card.style.display = "block";
+        }
+        else if (selectedPrice == "50000-100000" && price >= 50000 && price <= 100000) {
+            card.style.display = "block";
+        }
+        else if (selectedPrice == "100000-500000" && price > 100000 && price <= 500000) {
+            card.style.display = "block";
+        }
+        else if (selectedPrice == "500000-1000000" && price > 500000 && price <= 1000000) {
+            card.style.display = "block";
+        }
+        else if (selectedPrice == "over1000000" && price > 1000000) {
+            card.style.display = "block";
+        }
+        else {
+            card.style.display = "none";
+        }
+    });
+});
+
