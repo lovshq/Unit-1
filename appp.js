@@ -173,3 +173,5 @@ priceFilter.addEventListener("change", function() {
     });
 });
 
+
+
