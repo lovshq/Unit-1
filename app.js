@@ -1,29 +1,54 @@
-let x = document.querySelector
-x.style.backgroundColor = "red";
-const header = document.querySelector;
-header.style.backgroundColor = "blue"
+/* function binaryToDec(x) { 
+  x = x.toString(); // this is used to start off the string and also to define x 
+  let dec = 0;   // this is simply used to give a value for dec 
+  for (let i = 0; i < x.length; i++); // this is used to determine the length and identify where you should be adding 
+  let place = x.length - i; // this is used to find where the 1's and 0's are placed within the binary code 
+  let decimal = 2 ** place // this is used to essentially show what "equation" to use for the numbers we have 
+  dec = x[1] * decimal; //  this is used to get the total or the outcome of the equation we have 
+console.log(dec); // used to get an output 
+} */
+/* 
+binaryToDec(10010); */ //  used to check the code by giving an example 
+// when 1 shows up find corresponding number and add it all up 0 always equals nothing , complete this by using a string 
 
-// header.textContent = "Hello World";
-
-
-function getRGB(){
-let r = Math.floor(Math.random() * 256); 
-let g = Math.floor(Math.random() * 256); 
-let b = Math.floor(Math.random() * 256); 
-const box = document.querySelector(".box")
-box.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
-header.textContent = `rgb(${r}, ${g}, ${b})`;
+function binaryToDec(x) { 
+  x = x.toString();
+  let dec = 0;
+  let place = 0; 
+  let decimal = 0; 
+  for (let i = 0; i < x.length; i++);
+  place = x.length - i - 1;
+  decimal = 2 ** place;
+  dec += x[1] * decimal;
+console.log(dec); // used to get an output 
 }
 
-const header = document.getElementById("color");
-let x = 0; 
-document.getElementById("btn").addEventListener("click", function(){
-   console.log("test");
-   x++;
- getRGB();
-}); 
+binaryToDec(10010);
 
 
+function decToBinary() {
+  let binary = 0;
+  return binary;
+}
 
-// notes
+decToBinary()
+
+// review the chart given on the paper
+
+
+// whalens way
+
+
+function binaryToDec (binary){
+  let decimal = 0;
+  let place = 0;
+  let placeValue = 0;
+  for (let i = 0; i < binary.length; i++);{
+    place = binary.length - i -1
+    placeValue = 2**place
+    decimal += placeValue * binary [i]
+
+  }
+}
+binaryToDec(10010);
 
