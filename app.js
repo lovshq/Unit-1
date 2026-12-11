@@ -11,44 +11,45 @@ console.log(dec); // used to get an output
 binaryToDec(10010); */ //  used to check the code by giving an example 
 // when 1 shows up find corresponding number and add it all up 0 always equals nothing , complete this by using a string 
 
-function binaryToDec(x) { 
+/* function binaryToDec(x) { 
   x = x.toString();
   let dec = 0;
-  let place = 0; 
+  let place = x.length - i - 1;; 
   let decimal = 0; 
   for (let i = 0; i < x.length; i++);
-  place = x.length - i - 1;
   decimal = 2 ** place;
   dec += x[1] * decimal;
 console.log(dec); // used to get an output 
 }
 
-binaryToDec(10010);
+binaryToDec(10010); */
 
+// whalens way 
+/* function binaryToDec(binary){
+  let decimal = 0;
+  for (let i = 0; i < binary.length; i++);{
+    if (binary[binary.length - i- 1]){
+
+    }
+  }
+  return decimal;
+}
+binaryToDec("0101");
 
 function decToBinary() {
-  let binary = 0;
-  return binary;
+  let binary = "0";
+  while(integer > 0) {
+  binary = integer % 2;
+  integer = Math.floor(integer / 2);
+} 
+console.log(binary);
 }
-
-decToBinary()
-
+decToBinary(5);
 // review the chart given on the paper
 
+ */
 
-// whalens way
-
-
-function binaryToDec (binary){
-  let decimal = 0;
-  let place = 0;
-  let placeValue = 0;
-  for (let i = 0; i < binary.length; i++);{
-    place = binary.length - i -1
-    placeValue = 2**place
-    decimal += placeValue * binary [i]
-
-  }
-}
-binaryToDec(10010);
+let x = [1, 2, 6, 9, 5];
+let y = [1, 6, 3, 8];
+let z = [];
 
